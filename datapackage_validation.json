@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.69,
+  "time": 0.959,
   "errors": [],
   "tasks": [
     {
@@ -141,13 +141,13 @@
         "scheme": "file",
         "title": "Contratos",
         "stats": {
-          "hash": "2236a8eefe69b9874c1f7172118bfb98",
-          "bytes": 603924,
+          "hash": "552b1473f5e53ac3928b408286e08187",
+          "bytes": 606369,
           "fields": 30,
-          "rows": 685
+          "rows": 688
         }
       },
-      "time": 0.06,
+      "time": 0.086,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -375,7 +375,7 @@
           "rows": 0
         }
       },
-      "time": 0.058,
+      "time": 0.082,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -84477,13 +84477,13 @@
         "scheme": "file",
         "title": "Coordenadas",
         "stats": {
-          "hash": "b64c1316ec3df1f8dc5ee0bd90416b7a",
-          "bytes": 65430,
+          "hash": "0a4318c7c9f8b60753c3eefa6b6b3edb",
+          "bytes": 65593,
           "fields": 6,
-          "rows": 938
+          "rows": 941
         }
       },
-      "time": 0.019,
+      "time": 0.026,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -84557,13 +84557,13 @@
         "scheme": "file",
         "title": "Fiscais",
         "stats": {
-          "hash": "097d8bc08fc9bfa06e02077693706200",
-          "bytes": 681790,
+          "hash": "647b3412e41d4ec08911da54f7990436",
+          "bytes": 683707,
           "fields": 7,
-          "rows": 5656
+          "rows": 5672
         }
       },
-      "time": 0.087,
+      "time": 0.116,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -86354,7 +86354,7 @@
           "rows": 0
         }
       },
-      "time": 0.037,
+      "time": 0.058,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120429,13 +120429,13 @@
         "scheme": "file",
         "title": "Municípios",
         "stats": {
-          "hash": "798c179c838c58edc1d30e843e11bbcc",
-          "bytes": 577481,
+          "hash": "1580a9f64c578085d38041777e343d5b",
+          "bytes": 578924,
           "fields": 5,
-          "rows": 9006
+          "rows": 9028
         }
       },
-      "time": 0.106,
+      "time": 0.142,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120529,13 +120529,13 @@
         "scheme": "file",
         "title": "Obras",
         "stats": {
-          "hash": "fabdaeea50db549d33fd53f422791a4e",
-          "bytes": 180406,
+          "hash": "440cf3701ce5f689f2c454bddf186e81",
+          "bytes": 181145,
           "fields": 12,
-          "rows": 777
+          "rows": 780
         }
       },
-      "time": 0.026,
+      "time": 0.035,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120609,13 +120609,13 @@
         "scheme": "file",
         "title": "Situação.",
         "stats": {
-          "hash": "c6fa65680d80b99ea821a7641358f5a5",
-          "bytes": 181610,
+          "hash": "dfdc314b6da06fa30515deb73bd2e13e",
+          "bytes": 182610,
           "fields": 7,
-          "rows": 2180
+          "rows": 2192
         }
       },
-      "time": 0.048,
+      "time": 0.073,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120701,13 +120701,13 @@
         "scheme": "file",
         "title": "Trechos",
         "stats": {
-          "hash": "6087888b80d59ed74b37048e2f1fa52b",
-          "bytes": 615046,
+          "hash": "0b2fb6097a9cae3697aee2b70b2a0081",
+          "bytes": 615658,
           "fields": 10,
-          "rows": 4845
+          "rows": 4851
         }
       },
-      "time": 0.094,
+      "time": 0.127,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120747,8 +120747,8 @@
             "",
             "2301520 000021/2021"
           ],
-          "rowNumber": 4456,
-          "rowPosition": 4457,
+          "rowNumber": 4460,
+          "rowPosition": 4461,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120757,7 +120757,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Rescindido\" in row \"4457\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Rescindido\" in row \"4461\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120777,8 +120777,8 @@
             "",
             "2301601 000001/2023"
           ],
-          "rowNumber": 4466,
-          "rowPosition": 4467,
+          "rowNumber": 4470,
+          "rowPosition": 4471,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120787,7 +120787,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"4467\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"4471\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120807,8 +120807,8 @@
             "",
             "2301601 000001/2023"
           ],
-          "rowNumber": 4468,
-          "rowPosition": 4469,
+          "rowNumber": 4472,
+          "rowPosition": 4473,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120817,7 +120817,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"4469\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"4473\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120837,8 +120837,8 @@
             "",
             "2301601 000001/2023"
           ],
-          "rowNumber": 4507,
-          "rowPosition": 4508,
+          "rowNumber": 4511,
+          "rowPosition": 4512,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120847,7 +120847,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"4508\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"4512\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120867,8 +120867,8 @@
             "",
             "2301601 000001/2023"
           ],
-          "rowNumber": 4544,
-          "rowPosition": 4545,
+          "rowNumber": 4549,
+          "rowPosition": 4550,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120877,7 +120877,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"4545\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"4550\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120897,8 +120897,8 @@
             "",
             "2301520 000001/2021"
           ],
-          "rowNumber": 4557,
-          "rowPosition": 4558,
+          "rowNumber": 4562,
+          "rowPosition": 4563,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120907,7 +120907,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Rescindido\" in row \"4558\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Rescindido\" in row \"4563\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120927,8 +120927,8 @@
             "",
             "2301520 000006/2020"
           ],
-          "rowNumber": 4624,
-          "rowPosition": 4625,
+          "rowNumber": 4629,
+          "rowPosition": 4630,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120937,7 +120937,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Rescindido\" in row \"4625\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Rescindido\" in row \"4630\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120957,8 +120957,8 @@
             "",
             "2301601 000001/2023"
           ],
-          "rowNumber": 4628,
-          "rowPosition": 4629,
+          "rowNumber": 4634,
+          "rowPosition": 4635,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120967,7 +120967,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"4629\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"4635\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -120987,8 +120987,8 @@
             "",
             "2301601 000001/2023"
           ],
-          "rowNumber": 4630,
-          "rowPosition": 4631,
+          "rowNumber": 4635,
+          "rowPosition": 4636,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -120997,7 +120997,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"4631\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"4636\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121017,8 +121017,8 @@
             "",
             "Não Disponível"
           ],
-          "rowNumber": 4641,
-          "rowPosition": 4642,
+          "rowNumber": 4647,
+          "rowPosition": 4648,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121027,7 +121027,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Concluído\" in row \"4642\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Concluído\" in row \"4648\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121047,8 +121047,8 @@
             "",
             "Não Disponível"
           ],
-          "rowNumber": 4662,
-          "rowPosition": 4663,
+          "rowNumber": 4667,
+          "rowPosition": 4668,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121057,7 +121057,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Em andamento\" in row \"4663\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Em andamento\" in row \"4668\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121077,8 +121077,8 @@
             "",
             "Não Disponível"
           ],
-          "rowNumber": 4663,
-          "rowPosition": 4664,
+          "rowNumber": 4669,
+          "rowPosition": 4670,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121087,7 +121087,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Em andamento\" in row \"4664\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Em andamento\" in row \"4670\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121107,8 +121107,8 @@
             "",
             "Não Disponível"
           ],
-          "rowNumber": 4682,
-          "rowPosition": 4683,
+          "rowNumber": 4688,
+          "rowPosition": 4689,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121117,7 +121117,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Em andamento\" in row \"4683\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Em andamento\" in row \"4689\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121137,8 +121137,8 @@
             "",
             "2301762 000016/2017"
           ],
-          "rowNumber": 4734,
-          "rowPosition": 4735,
+          "rowNumber": 4740,
+          "rowPosition": 4741,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121147,7 +121147,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Concluído\" in row \"4735\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Concluído\" in row \"4741\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121167,8 +121167,8 @@
             "",
             "2301520 000013/2021"
           ],
-          "rowNumber": 4758,
-          "rowPosition": 4759,
+          "rowNumber": 4763,
+          "rowPosition": 4764,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121177,7 +121177,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Extinto\" in row \"4759\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Extinto\" in row \"4764\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121197,8 +121197,8 @@
             "",
             "2301520 000006/2020"
           ],
-          "rowNumber": 4764,
-          "rowPosition": 4765,
+          "rowNumber": 4769,
+          "rowPosition": 4770,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121207,7 +121207,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Rescindido\" in row \"4765\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Rescindido\" in row \"4770\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -121227,8 +121227,8 @@
             "",
             "Não Disponível"
           ],
-          "rowNumber": 4838,
-          "rowPosition": 4839,
+          "rowNumber": 4843,
+          "rowPosition": 4844,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121237,7 +121237,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Em andamento\" in row \"4839\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Em andamento\" in row \"4844\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         }
       ],
@@ -121393,13 +121393,13 @@
         "title": "Insira um título humanamente legível para este recurso.",
         "description": "Insira a descrição/explicação detalhada deste recurso.",
         "stats": {
-          "hash": "b4c4f9442afac77c5509ed15646c1248",
-          "bytes": 429824,
+          "hash": "3a0bc9f4d41f46187903601ff9e1eb19",
+          "bytes": 428695,
           "fields": 32,
-          "rows": 479
+          "rows": 478
         }
       },
-      "time": 0.044,
+      "time": 0.059,
       "scope": [
         "hash-count-error",
         "byte-count-error",
