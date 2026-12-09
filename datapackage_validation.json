@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.962,
+  "time": 0.724,
   "errors": [],
   "tasks": [
     {
@@ -141,13 +141,13 @@
         "scheme": "file",
         "title": "Contratos",
         "stats": {
-          "hash": "ec6432916b390007ba6e55a1d5056129",
-          "bytes": 607340,
+          "hash": "30b249ce4350b58dc8168e9edb46933f",
+          "bytes": 607605,
           "fields": 30,
           "rows": 689
         }
       },
-      "time": 0.086,
+      "time": 0.063,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -375,7 +375,7 @@
           "rows": 0
         }
       },
-      "time": 0.083,
+      "time": 0.061,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -84483,7 +84483,7 @@
           "rows": 942
         }
       },
-      "time": 0.026,
+      "time": 0.021,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -84557,13 +84557,13 @@
         "scheme": "file",
         "title": "Fiscais",
         "stats": {
-          "hash": "1e1c3fa4c4a5d938fea77c94f632e065",
-          "bytes": 685791,
+          "hash": "15bc4ca9e371e515a8ed339f319fc97f",
+          "bytes": 686131,
           "fields": 7,
-          "rows": 5688
+          "rows": 5691
         }
       },
-      "time": 0.116,
+      "time": 0.091,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -86543,7 +86543,7 @@
           "rows": 0
         }
       },
-      "time": 0.057,
+      "time": 0.04,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120618,13 +120618,13 @@
         "scheme": "file",
         "title": "Municípios",
         "stats": {
-          "hash": "fbaaaedf07da40675e0587d4b339d461",
-          "bytes": 579192,
+          "hash": "7233fb53b632feeb7b5750815b05a996",
+          "bytes": 580232,
           "fields": 5,
-          "rows": 9032
+          "rows": 9048
         }
       },
-      "time": 0.14,
+      "time": 0.112,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120718,13 +120718,13 @@
         "scheme": "file",
         "title": "Obras",
         "stats": {
-          "hash": "920caa4b76ddff52f6ce084b5cd35fdf",
-          "bytes": 181458,
+          "hash": "e1806d5af9c3ba39221d2a21f2a98c7c",
+          "bytes": 181489,
           "fields": 12,
           "rows": 781
         }
       },
-      "time": 0.036,
+      "time": 0.027,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120798,13 +120798,13 @@
         "scheme": "file",
         "title": "Situação.",
         "stats": {
-          "hash": "e3a37ad9e64b2aab16c432b53b62bc94",
-          "bytes": 183367,
+          "hash": "07dbcfb5d4969d671bf7ede4048c874b",
+          "bytes": 183813,
           "fields": 7,
-          "rows": 2200
+          "rows": 2204
         }
       },
-      "time": 0.074,
+      "time": 0.05,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120896,7 +120896,7 @@
           "rows": 4852
         }
       },
-      "time": 0.13,
+      "time": 0.098,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -121618,7 +121618,7 @@
           "rows": 482
         }
       },
-      "time": 0.06,
+      "time": 0.045,
       "scope": [
         "hash-count-error",
         "byte-count-error",
