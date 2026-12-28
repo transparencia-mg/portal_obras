@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.973,
+  "time": 0.963,
   "errors": [],
   "tasks": [
     {
@@ -141,13 +141,13 @@
         "scheme": "file",
         "title": "Contratos",
         "stats": {
-          "hash": "7433cc8620d2087fd081172a12f16fd5",
-          "bytes": 609465,
+          "hash": "a7231fd9cadeb196332e776a53e18818",
+          "bytes": 610813,
           "fields": 30,
-          "rows": 691
+          "rows": 692
         }
       },
-      "time": 0.095,
+      "time": 0.085,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -375,7 +375,7 @@
           "rows": 0
         }
       },
-      "time": 0.084,
+      "time": 0.081,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -84477,10 +84477,10 @@
         "scheme": "file",
         "title": "Coordenadas",
         "stats": {
-          "hash": "de402b792f4596ffd7570dc905d12f15",
-          "bytes": 65806,
+          "hash": "5703c246144cfac2348134ce3dce062a",
+          "bytes": 65862,
           "fields": 6,
-          "rows": 944
+          "rows": 945
         }
       },
       "time": 0.026,
@@ -84557,13 +84557,13 @@
         "scheme": "file",
         "title": "Fiscais",
         "stats": {
-          "hash": "a4c160145a90634d549881251acb67b3",
-          "bytes": 687547,
+          "hash": "03cea9d693266d66a77431dbe1d20fc7",
+          "bytes": 688180,
           "fields": 7,
-          "rows": 5703
+          "rows": 5708
         }
       },
-      "time": 0.116,
+      "time": 0.115,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -85005,6 +85005,33 @@
             "CREA 105715/D",
             "Representante da Diretoria de Projetos"
           ],
+          "rowNumber": 2622,
+          "rowPosition": 2623,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"2623\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "Registro de Preços",
+          "fieldName": "contrato_siad",
+          "fieldNumber": 2,
+          "fieldPosition": 2,
+          "cells": [
+            "ATA RP-LOTE 1",
+            "Registro de Preços",
+            "Obra 1",
+            "2301601 000001/2023",
+            "Henrique de Medeiros Pereira",
+            "MG-174.905/D",
+            "Diretor de Projetos "
+          ],
           "rowNumber": 2623,
           "rowPosition": 2624,
           "code": "type-error",
@@ -85028,9 +85055,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Henrique de Medeiros Pereira",
-            "MG-174.905/D",
-            "Diretor de Projetos "
+            "Anna Luiza Braga Amaral Bicalho ",
+            "CREA  MG:163087- D",
+            "Gerente"
           ],
           "rowNumber": 2624,
           "rowPosition": 2625,
@@ -85051,16 +85078,16 @@
           "fieldNumber": 2,
           "fieldPosition": 2,
           "cells": [
-            "ATA RP-LOTE 1",
+            "ATA RP-LOTE 2",
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Anna Luiza Braga Amaral Bicalho ",
-            "CREA  MG:163087- D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante da Diretoria de Projetos"
           ],
-          "rowNumber": 2625,
-          "rowPosition": 2626,
+          "rowNumber": 2653,
+          "rowPosition": 2654,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -85069,7 +85096,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"2626\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"2654\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -85082,9 +85109,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante da Diretoria de Projetos"
+            "Henrique de Medeiros Pereira",
+            "MG-174.905/D",
+            "Diretor de Projetos "
           ],
           "rowNumber": 2654,
           "rowPosition": 2655,
@@ -85109,9 +85136,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Henrique de Medeiros Pereira",
-            "MG-174.905/D",
-            "Diretor de Projetos "
+            "Anna Luiza Braga Amaral Bicalho ",
+            "CREA  MG:163087- D",
+            "Gerente"
           ],
           "rowNumber": 2655,
           "rowPosition": 2656,
@@ -85132,13 +85159,13 @@
           "fieldNumber": 2,
           "fieldPosition": 2,
           "cells": [
-            "ATA RP-LOTE 2",
+            "ATA RP-LOTE 3",
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Anna Luiza Braga Amaral Bicalho ",
-            "CREA  MG:163087- D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante da Diretoria de Projetos"
           ],
           "rowNumber": 2656,
           "rowPosition": 2657,
@@ -85163,9 +85190,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante da Diretoria de Projetos"
+            "Henrique de Medeiros Pereira",
+            "MG-174.905/D",
+            "Diretor de Projetos "
           ],
           "rowNumber": 2657,
           "rowPosition": 2658,
@@ -85190,9 +85217,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Henrique de Medeiros Pereira",
-            "MG-174.905/D",
-            "Diretor de Projetos "
+            "Anna Luiza Braga Amaral Bicalho ",
+            "CREA  MG:163087- D",
+            "Gerente"
           ],
           "rowNumber": 2658,
           "rowPosition": 2659,
@@ -85213,16 +85240,16 @@
           "fieldNumber": 2,
           "fieldPosition": 2,
           "cells": [
-            "ATA RP-LOTE 3",
+            "ATA RP-LOTE 4",
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Anna Luiza Braga Amaral Bicalho ",
-            "CREA  MG:163087- D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante da Diretoria de Projetos"
           ],
-          "rowNumber": 2659,
-          "rowPosition": 2660,
+          "rowNumber": 2666,
+          "rowPosition": 2667,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -85231,7 +85258,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"2660\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Registro de Preços\" in row \"2667\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         },
         {
@@ -85244,9 +85271,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante da Diretoria de Projetos"
+            "Henrique de Medeiros Pereira",
+            "MG-174.905/D",
+            "Diretor de Projetos "
           ],
           "rowNumber": 2667,
           "rowPosition": 2668,
@@ -85271,9 +85298,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Henrique de Medeiros Pereira",
-            "MG-174.905/D",
-            "Diretor de Projetos "
+            "Anna Luiza Braga Amaral Bicalho ",
+            "CREA  MG:163087- D",
+            "Gerente"
           ],
           "rowNumber": 2668,
           "rowPosition": 2669,
@@ -85294,13 +85321,13 @@
           "fieldNumber": 2,
           "fieldPosition": 2,
           "cells": [
-            "ATA RP-LOTE 4",
+            "ATA RP-LOTE 5",
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Anna Luiza Braga Amaral Bicalho ",
-            "CREA  MG:163087- D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante da Diretoria de Projetos"
           ],
           "rowNumber": 2669,
           "rowPosition": 2670,
@@ -85325,9 +85352,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante da Diretoria de Projetos"
+            "Henrique de Medeiros Pereira",
+            "MG-174.905/D",
+            "Diretor de Projetos "
           ],
           "rowNumber": 2670,
           "rowPosition": 2671,
@@ -85352,9 +85379,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Henrique de Medeiros Pereira",
-            "MG-174.905/D",
-            "Diretor de Projetos "
+            "Anna Luiza Braga Amaral Bicalho ",
+            "CREA  MG:163087- D",
+            "Gerente"
           ],
           "rowNumber": 2671,
           "rowPosition": 2672,
@@ -85375,13 +85402,13 @@
           "fieldNumber": 2,
           "fieldPosition": 2,
           "cells": [
-            "ATA RP-LOTE 5",
+            "ATA RP-LOTE 6",
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Anna Luiza Braga Amaral Bicalho ",
-            "CREA  MG:163087- D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante da Diretoria de Projetos"
           ],
           "rowNumber": 2672,
           "rowPosition": 2673,
@@ -85406,9 +85433,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante da Diretoria de Projetos"
+            "Henrique de Medeiros Pereira",
+            "MG-174.905/D",
+            "Diretor de Projetos "
           ],
           "rowNumber": 2673,
           "rowPosition": 2674,
@@ -85433,9 +85460,9 @@
             "Registro de Preços",
             "Obra 1",
             "2301601 000001/2023",
-            "Henrique de Medeiros Pereira",
-            "MG-174.905/D",
-            "Diretor de Projetos "
+            "Anna Luiza Braga Amaral Bicalho ",
+            "CREA  MG:163087- D",
+            "Gerente"
           ],
           "rowNumber": 2674,
           "rowPosition": 2675,
@@ -85451,33 +85478,6 @@
           "description": "The value does not match the schema type and format for this field."
         },
         {
-          "cell": "Registro de Preços",
-          "fieldName": "contrato_siad",
-          "fieldNumber": 2,
-          "fieldPosition": 2,
-          "cells": [
-            "ATA RP-LOTE 6",
-            "Registro de Preços",
-            "Obra 1",
-            "2301601 000001/2023",
-            "Anna Luiza Braga Amaral Bicalho ",
-            "CREA  MG:163087- D",
-            "Gerente"
-          ],
-          "rowNumber": 2675,
-          "rowPosition": 2676,
-          "code": "type-error",
-          "name": "Type Error",
-          "tags": [
-            "#table",
-            "#row",
-            "#cell"
-          ],
-          "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Registro de Preços\" in row \"2676\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
-          "description": "The value does not match the schema type and format for this field."
-        },
-        {
           "cell": "Em andamento",
           "fieldName": "contrato_siad",
           "fieldNumber": 2,
@@ -85490,6 +85490,33 @@
             "José Eustáquio Ferreira Caldas",
             "CREA 30.791",
             "Fiscal do Contrato"
+          ],
+          "rowNumber": 3766,
+          "rowPosition": 3767,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"Em andamento\" in row \"3767\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "Em andamento",
+          "fieldName": "contrato_siad",
+          "fieldNumber": 2,
+          "fieldPosition": 2,
+          "cells": [
+            "DPEI-030/2023",
+            "Em andamento",
+            "Obra 1",
+            "Não Disponível",
+            "Felipe Dutra de Resende",
+            "128102/04-D",
+            "Representante do Meio Ambiente"
           ],
           "rowNumber": 3767,
           "rowPosition": 3768,
@@ -85514,8 +85541,8 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "Felipe Dutra de Resende",
-            "128102/04-D",
+            "Andrea de Oliveira Prado",
+            "CREAMG - 109.983/D",
             "Representante do Meio Ambiente"
           ],
           "rowNumber": 3768,
@@ -85541,9 +85568,9 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "Andrea de Oliveira Prado",
-            "CREAMG - 109.983/D",
-            "Representante do Meio Ambiente"
+            "Jefferson Taffarel Guimarães Nogueira",
+            "CREA 160592/D",
+            "Gerente"
           ],
           "rowNumber": 3769,
           "rowPosition": 3770,
@@ -85568,9 +85595,9 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "Jefferson Taffarel Guimarães Nogueira",
-            "CREA 160592/D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3770,
           "rowPosition": 3771,
@@ -85595,9 +85622,9 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante do Serviço de Medições"
+            "Willian Barros Valamiel",
+            "CREA 57.228/D",
+            "Gerente"
           ],
           "rowNumber": 3771,
           "rowPosition": 3772,
@@ -85622,9 +85649,9 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "Willian Barros Valamiel",
-            "CREA 57.228/D",
-            "Gerente"
+            "CAMILA HILARIO BETHONICO DE MELO ",
+            "CREA 184928/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3772,
           "rowPosition": 3773,
@@ -85649,8 +85676,8 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "CAMILA HILARIO BETHONICO DE MELO ",
-            "CREA 184928/D",
+            "BRUNO ALBERTO VIANA ROCHA",
+            "CREA 183272/D",
             "Representante do Serviço de Medições"
           ],
           "rowNumber": 3773,
@@ -85676,9 +85703,9 @@
             "Em andamento",
             "Obra 1",
             "Não Disponível",
-            "BRUNO ALBERTO VIANA ROCHA",
-            "CREA 183272/D",
-            "Representante do Serviço de Medições"
+            "André Luis Cairo de Azevedo",
+            "CREA 6.052-6",
+            "Diretor"
           ],
           "rowNumber": 3774,
           "rowPosition": 3775,
@@ -85701,11 +85728,11 @@
           "cells": [
             "DPEI-030/2023",
             "Em andamento",
-            "Obra 1",
+            "Obra 2",
             "Não Disponível",
-            "André Luis Cairo de Azevedo",
-            "CREA 6.052-6",
-            "Diretor"
+            "José Eustáquio Ferreira Caldas",
+            "CREA 30.791",
+            "Fiscal do Contrato"
           ],
           "rowNumber": 3775,
           "rowPosition": 3776,
@@ -85730,9 +85757,9 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "José Eustáquio Ferreira Caldas",
-            "CREA 30.791",
-            "Fiscal do Contrato"
+            "Felipe Dutra de Resende",
+            "128102/04-D",
+            "Representante do Meio Ambiente"
           ],
           "rowNumber": 3776,
           "rowPosition": 3777,
@@ -85757,8 +85784,8 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "Felipe Dutra de Resende",
-            "128102/04-D",
+            "Andrea de Oliveira Prado",
+            "CREAMG - 109.983/D",
             "Representante do Meio Ambiente"
           ],
           "rowNumber": 3777,
@@ -85784,9 +85811,9 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "Andrea de Oliveira Prado",
-            "CREAMG - 109.983/D",
-            "Representante do Meio Ambiente"
+            "Jefferson Taffarel Guimarães Nogueira",
+            "CREA 160592/D",
+            "Gerente"
           ],
           "rowNumber": 3778,
           "rowPosition": 3779,
@@ -85811,9 +85838,9 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "Jefferson Taffarel Guimarães Nogueira",
-            "CREA 160592/D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3779,
           "rowPosition": 3780,
@@ -85838,9 +85865,9 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante do Serviço de Medições"
+            "Willian Barros Valamiel",
+            "CREA 57.228/D",
+            "Gerente"
           ],
           "rowNumber": 3780,
           "rowPosition": 3781,
@@ -85865,9 +85892,9 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "Willian Barros Valamiel",
-            "CREA 57.228/D",
-            "Gerente"
+            "CAMILA HILARIO BETHONICO DE MELO ",
+            "CREA 184928/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3781,
           "rowPosition": 3782,
@@ -85892,8 +85919,8 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "CAMILA HILARIO BETHONICO DE MELO ",
-            "CREA 184928/D",
+            "BRUNO ALBERTO VIANA ROCHA",
+            "CREA 183272/D",
             "Representante do Serviço de Medições"
           ],
           "rowNumber": 3782,
@@ -85919,9 +85946,9 @@
             "Em andamento",
             "Obra 2",
             "Não Disponível",
-            "BRUNO ALBERTO VIANA ROCHA",
-            "CREA 183272/D",
-            "Representante do Serviço de Medições"
+            "André Luis Cairo de Azevedo",
+            "CREA 6.052-6",
+            "Diretor"
           ],
           "rowNumber": 3783,
           "rowPosition": 3784,
@@ -85944,11 +85971,11 @@
           "cells": [
             "DPEI-030/2023",
             "Em andamento",
-            "Obra 2",
+            "Obra 3",
             "Não Disponível",
-            "André Luis Cairo de Azevedo",
-            "CREA 6.052-6",
-            "Diretor"
+            "José Eustáquio Ferreira Caldas",
+            "CREA 30.791",
+            "Fiscal do Contrato"
           ],
           "rowNumber": 3784,
           "rowPosition": 3785,
@@ -85973,9 +86000,9 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "José Eustáquio Ferreira Caldas",
-            "CREA 30.791",
-            "Fiscal do Contrato"
+            "Felipe Dutra de Resende",
+            "128102/04-D",
+            "Representante do Meio Ambiente"
           ],
           "rowNumber": 3785,
           "rowPosition": 3786,
@@ -86000,8 +86027,8 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "Felipe Dutra de Resende",
-            "128102/04-D",
+            "Andrea de Oliveira Prado",
+            "CREAMG - 109.983/D",
             "Representante do Meio Ambiente"
           ],
           "rowNumber": 3786,
@@ -86027,9 +86054,9 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "Andrea de Oliveira Prado",
-            "CREAMG - 109.983/D",
-            "Representante do Meio Ambiente"
+            "Jefferson Taffarel Guimarães Nogueira",
+            "CREA 160592/D",
+            "Gerente"
           ],
           "rowNumber": 3787,
           "rowPosition": 3788,
@@ -86054,9 +86081,9 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "Jefferson Taffarel Guimarães Nogueira",
-            "CREA 160592/D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3788,
           "rowPosition": 3789,
@@ -86081,9 +86108,9 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante do Serviço de Medições"
+            "Willian Barros Valamiel",
+            "CREA 57.228/D",
+            "Gerente"
           ],
           "rowNumber": 3789,
           "rowPosition": 3790,
@@ -86108,9 +86135,9 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "Willian Barros Valamiel",
-            "CREA 57.228/D",
-            "Gerente"
+            "CAMILA HILARIO BETHONICO DE MELO ",
+            "CREA 184928/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3790,
           "rowPosition": 3791,
@@ -86135,8 +86162,8 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "CAMILA HILARIO BETHONICO DE MELO ",
-            "CREA 184928/D",
+            "BRUNO ALBERTO VIANA ROCHA",
+            "CREA 183272/D",
             "Representante do Serviço de Medições"
           ],
           "rowNumber": 3791,
@@ -86162,9 +86189,9 @@
             "Em andamento",
             "Obra 3",
             "Não Disponível",
-            "BRUNO ALBERTO VIANA ROCHA",
-            "CREA 183272/D",
-            "Representante do Serviço de Medições"
+            "André Luis Cairo de Azevedo",
+            "CREA 6.052-6",
+            "Diretor"
           ],
           "rowNumber": 3792,
           "rowPosition": 3793,
@@ -86187,11 +86214,11 @@
           "cells": [
             "DPEI-030/2023",
             "Em andamento",
-            "Obra 3",
+            "Obra 4",
             "Não Disponível",
-            "André Luis Cairo de Azevedo",
-            "CREA 6.052-6",
-            "Diretor"
+            "José Eustáquio Ferreira Caldas",
+            "CREA 30.791",
+            "Fiscal do Contrato"
           ],
           "rowNumber": 3793,
           "rowPosition": 3794,
@@ -86216,9 +86243,9 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "José Eustáquio Ferreira Caldas",
-            "CREA 30.791",
-            "Fiscal do Contrato"
+            "Felipe Dutra de Resende",
+            "128102/04-D",
+            "Representante do Meio Ambiente"
           ],
           "rowNumber": 3794,
           "rowPosition": 3795,
@@ -86243,8 +86270,8 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "Felipe Dutra de Resende",
-            "128102/04-D",
+            "Andrea de Oliveira Prado",
+            "CREAMG - 109.983/D",
             "Representante do Meio Ambiente"
           ],
           "rowNumber": 3795,
@@ -86270,9 +86297,9 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "Andrea de Oliveira Prado",
-            "CREAMG - 109.983/D",
-            "Representante do Meio Ambiente"
+            "Jefferson Taffarel Guimarães Nogueira",
+            "CREA 160592/D",
+            "Gerente"
           ],
           "rowNumber": 3796,
           "rowPosition": 3797,
@@ -86297,9 +86324,9 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "Jefferson Taffarel Guimarães Nogueira",
-            "CREA 160592/D",
-            "Gerente"
+            "Diogo Miranda Amaral",
+            "CREA 105715/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3797,
           "rowPosition": 3798,
@@ -86324,9 +86351,9 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "Diogo Miranda Amaral",
-            "CREA 105715/D",
-            "Representante do Serviço de Medições"
+            "Willian Barros Valamiel",
+            "CREA 57.228/D",
+            "Gerente"
           ],
           "rowNumber": 3798,
           "rowPosition": 3799,
@@ -86351,9 +86378,9 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "Willian Barros Valamiel",
-            "CREA 57.228/D",
-            "Gerente"
+            "CAMILA HILARIO BETHONICO DE MELO ",
+            "CREA 184928/D",
+            "Representante do Serviço de Medições"
           ],
           "rowNumber": 3799,
           "rowPosition": 3800,
@@ -86378,8 +86405,8 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "CAMILA HILARIO BETHONICO DE MELO ",
-            "CREA 184928/D",
+            "BRUNO ALBERTO VIANA ROCHA",
+            "CREA 183272/D",
             "Representante do Serviço de Medições"
           ],
           "rowNumber": 3800,
@@ -86405,9 +86432,9 @@
             "Em andamento",
             "Obra 4",
             "Não Disponível",
-            "BRUNO ALBERTO VIANA ROCHA",
-            "CREA 183272/D",
-            "Representante do Serviço de Medições"
+            "André Luis Cairo de Azevedo",
+            "CREA 6.052-6",
+            "Diretor"
           ],
           "rowNumber": 3801,
           "rowPosition": 3802,
@@ -86420,33 +86447,6 @@
           ],
           "note": "type is \"integer/default\"",
           "message": "Type error in the cell \"Em andamento\" in row \"3802\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
-          "description": "The value does not match the schema type and format for this field."
-        },
-        {
-          "cell": "Em andamento",
-          "fieldName": "contrato_siad",
-          "fieldNumber": 2,
-          "fieldPosition": 2,
-          "cells": [
-            "DPEI-030/2023",
-            "Em andamento",
-            "Obra 4",
-            "Não Disponível",
-            "André Luis Cairo de Azevedo",
-            "CREA 6.052-6",
-            "Diretor"
-          ],
-          "rowNumber": 3802,
-          "rowPosition": 3803,
-          "code": "type-error",
-          "name": "Type Error",
-          "tags": [
-            "#table",
-            "#row",
-            "#cell"
-          ],
-          "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Em andamento\" in row \"3803\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         }
       ],
@@ -120618,10 +120618,10 @@
         "scheme": "file",
         "title": "Municípios",
         "stats": {
-          "hash": "fc909dbb337c48fe7123c0db48313325",
-          "bytes": 581947,
+          "hash": "ed3aae41dc17b0537f258111e7a0b5d3",
+          "bytes": 582157,
           "fields": 5,
-          "rows": 9074
+          "rows": 9077
         }
       },
       "time": 0.142,
@@ -120718,13 +120718,13 @@
         "scheme": "file",
         "title": "Obras",
         "stats": {
-          "hash": "c1b755fc6808e1226d106369fe72f3c0",
-          "bytes": 181886,
+          "hash": "144cf297ae8394708059a8db55805a23",
+          "bytes": 182340,
           "fields": 12,
-          "rows": 783
+          "rows": 784
         }
       },
-      "time": 0.036,
+      "time": 0.035,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -120798,10 +120798,10 @@
         "scheme": "file",
         "title": "Situação.",
         "stats": {
-          "hash": "e82f3de9518c32a1d1d24af79bc2eb31",
-          "bytes": 184640,
+          "hash": "9c9813948f01fee3affedb94328e8e61",
+          "bytes": 185988,
           "fields": 7,
-          "rows": 2213
+          "rows": 2227
         }
       },
       "time": 0.075,
@@ -120890,10 +120890,10 @@
         "scheme": "file",
         "title": "Trechos",
         "stats": {
-          "hash": "0745e1159213ea0c099ed32d9aca9802",
-          "bytes": 615839,
+          "hash": "8c86888837a8788ab19bf41a4e3d4735",
+          "bytes": 615899,
           "fields": 10,
-          "rows": 4854
+          "rows": 4855
         }
       },
       "time": 0.127,
@@ -121446,8 +121446,8 @@
             "",
             "Não Disponível"
           ],
-          "rowNumber": 4846,
-          "rowPosition": 4847,
+          "rowNumber": 4847,
+          "rowPosition": 4848,
           "code": "type-error",
           "name": "Type Error",
           "tags": [
@@ -121456,7 +121456,7 @@
             "#cell"
           ],
           "note": "type is \"integer/default\"",
-          "message": "Type error in the cell \"Em andamento\" in row \"4847\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
+          "message": "Type error in the cell \"Em andamento\" in row \"4848\" and field \"contrato_siad\" at position \"2\": type is \"integer/default\"",
           "description": "The value does not match the schema type and format for this field."
         }
       ],
@@ -121612,13 +121612,13 @@
         "title": "Insira um título humanamente legível para este recurso.",
         "description": "Insira a descrição/explicação detalhada deste recurso.",
         "stats": {
-          "hash": "c2f15235f6a8a09c6f7acf3ed39b0ad9",
-          "bytes": 433480,
+          "hash": "968dae5bfb535df81e88a999563e2160",
+          "bytes": 434529,
           "fields": 32,
-          "rows": 483
+          "rows": 484
         }
       },
-      "time": 0.06,
+      "time": 0.058,
       "scope": [
         "hash-count-error",
         "byte-count-error",
